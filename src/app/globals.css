@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gea-cream text-gea-ink font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .micro-label {
+    @apply text-[10px] font-sans uppercase tracking-[0.15em] text-gea-taupe font-medium;
+  }
+
+  .card {
+    @apply bg-white border border-gea-sand p-4;
+  }
+
+  .btn {
+    @apply px-4 py-2 border border-gea-charcoal text-gea-charcoal font-sans text-sm uppercase tracking-wider
+           hover:bg-gea-charcoal hover:text-white transition-colors duration-150 cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply bg-gea-charcoal text-white border-gea-charcoal
+           hover:bg-gea-ink;
+  }
+
+  .btn-danger {
+    @apply border-gea-error text-gea-error
+           hover:bg-gea-error hover:text-white;
+  }
+
+  .btn-sm {
+    @apply px-3 py-1 text-xs;
+  }
+
+  .input {
+    @apply w-full px-3 py-2 border border-gea-sand bg-white text-gea-ink font-sans text-sm
+           focus:outline-none focus:border-gea-charcoal;
+  }
+
+  .select {
+    @apply w-full px-3 py-2 border border-gea-sand bg-white text-gea-ink font-sans text-sm
+           focus:outline-none focus:border-gea-charcoal appearance-none;
+  }
+
+  .status-badge {
+    @apply inline-block px-2 py-0.5 text-[10px] uppercase tracking-wider font-sans font-medium border;
+  }
+
+  .status-active { @apply border-gea-success text-gea-success; }
+  .status-paused { @apply border-gea-taupe text-gea-taupe; }
+  .status-running { @apply border-gea-warning text-gea-warning; }
+  .status-succeeded { @apply border-gea-success text-gea-success; }
+  .status-failed { @apply border-gea-error text-gea-error; }
+  .status-queued { @apply border-gea-taupe text-gea-taupe; }
+  .status-skipped { @apply border-gea-sand text-gea-taupe; }
+}
